@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "essentialvanillaplus",
+  "version": "${version}",
+  "name": "Essential Vanilla+",
+  "description": "Zero-dependency client utility pack combining Fullbright, Zoom, Shulker Preview, Saturation Overlay, and FreeCam in one lightweight jar.",
+  "authors": [
+    "Essential Vanilla+ Contributors"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/essential-vanilla-plus",
+    "sources": "https://github.com/essentialvanillaplus/essential-vanilla-plus"
+  },
+  "license": "MIT",
+  "icon": "assets/essentialvanillaplus/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.essentialvanillaplus.EssentialVanillaPlus"
+    ]
+  },
+  "mixins": [
+    "essentialvanillaplus.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": ">=26.1 <=26.4.99",
+    "java": ">=25"
+  },
+  "suggests": {
+    "fabric-api": "*"
+  }
+}
